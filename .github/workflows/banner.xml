@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home-screen banner shown by Google TV / Android TV launchers. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#0F6CBD"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#12A8A0"
+        android:pathData="M0,150h320v30h-320z" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M128,48 L160,112 L192,48"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="14" />
+    <path
+        android:fillColor="#B8FFF4"
+        android:pathData="M193,112a7,7 0,1 0,14 0a7,7 0,1 0,-14 0" />
+</vector>
